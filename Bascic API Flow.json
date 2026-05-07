@@ -1,0 +1,318 @@
+{
+	"info": {
+		"_postman_id": "bade67a0-62b7-4a66-8553-6a10da6c48e0",
+		"name": "Task6",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "42933752"
+	},
+	"item": [
+		{
+			"name": "Create Board",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://api.trello.com/1/boards/?name=Postman&key=9192b6f6c6822b17c1979713c07924a4&token=ATTA4986f7512cd95859fe56863faea2b2ed3a0cde9e41c0795269b6c06bc5ff232eF6272B9E",
+					"protocol": "https",
+					"host": [
+						"api",
+						"trello",
+						"com"
+					],
+					"path": [
+						"1",
+						"boards",
+						""
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "Postman"
+						},
+						{
+							"key": "key_value",
+							"value": "{{key_value}}"
+						},
+						{
+							"key": "token",
+							"value": "{{token_value}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create List",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://api.trello.com/1/lists?name=Testing&idBoard=67ccf5da6f3905d0d9af000d&key=9192b6f6c6822b17c1979713c07924a4&token=ATTA4986f7512cd95859fe56863faea2b2ed3a0cde9e41c0795269b6c06bc5ff232eF6272B9E",
+					"protocol": "https",
+					"host": [
+						"api",
+						"trello",
+						"com"
+					],
+					"path": [
+						"1",
+						"lists"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "Testing"
+						},
+						{
+							"key": "idBoard",
+							"value": "67ccf5da6f3905d0d9af000d"
+						},
+						{
+							"key": "key",
+							"value": "{{key_value}}"
+						},
+						{
+							"key": "token",
+							"value": "{{token_value}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add another List",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://api.trello.com/1/lists?name=Deleted List&idBoard=67ccf5da6f3905d0d9af000d&key=9192b6f6c6822b17c1979713c07924a4&token=ATTA4986f7512cd95859fe56863faea2b2ed3a0cde9e41c0795269b6c06bc5ff232eF6272B9E",
+					"protocol": "https",
+					"host": [
+						"api",
+						"trello",
+						"com"
+					],
+					"path": [
+						"1",
+						"lists"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "Deleted List"
+						},
+						{
+							"key": "idBoard",
+							"value": "67ccf5da6f3905d0d9af000d"
+						},
+						{
+							"key": "key",
+							"value": "{{key_value}}"
+						},
+						{
+							"key": "token",
+							"value": "{{token_value}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Archive a List",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"url": {
+					"raw": "https://api.trello.com/1/lists/67ccf6b748e104972686aaad/closed?key=9192b6f6c6822b17c1979713c07924a4&token=ATTA4986f7512cd95859fe56863faea2b2ed3a0cde9e41c0795269b6c06bc5ff232eF6272B9E&value=true",
+					"protocol": "https",
+					"host": [
+						"api",
+						"trello",
+						"com"
+					],
+					"path": [
+						"1",
+						"lists",
+						"67ccf6b748e104972686aaad",
+						"closed"
+					],
+					"query": [
+						{
+							"key": "key",
+							"value": "{{key_value}}"
+						},
+						{
+							"key": "token",
+							"value": "{{token_value}}"
+						},
+						{
+							"key": "value",
+							"value": "true"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Create a card on a list",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "https://api.trello.com/1/cards?idList=67ccf644e87bda0bc7e29271&key=9192b6f6c6822b17c1979713c07924a4&token=ATTA4986f7512cd95859fe56863faea2b2ed3a0cde9e41c0795269b6c06bc5ff232eF6272B9E&name=Task 6",
+					"protocol": "https",
+					"host": [
+						"api",
+						"trello",
+						"com"
+					],
+					"path": [
+						"1",
+						"cards"
+					],
+					"query": [
+						{
+							"key": "idList",
+							"value": "67ccf644e87bda0bc7e29271"
+						},
+						{
+							"key": "key",
+							"value": "{{key_value}}"
+						},
+						{
+							"key": "token",
+							"value": "{{token_value}}"
+						},
+						{
+							"key": "name",
+							"value": "Task 6"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Checklist to a card",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://api.trello.com/1/checklists?idCard=67ccf84e1233c0495a994ed0&key=9192b6f6c6822b17c1979713c07924a4&token=ATTA4986f7512cd95859fe56863faea2b2ed3a0cde9e41c0795269b6c06bc5ff232eF6272B9E&name=Steps",
+					"protocol": "https",
+					"host": [
+						"api",
+						"trello",
+						"com"
+					],
+					"path": [
+						"1",
+						"checklists"
+					],
+					"query": [
+						{
+							"key": "idCard",
+							"value": "67ccf84e1233c0495a994ed0"
+						},
+						{
+							"key": "key",
+							"value": "{{key_value}}"
+						},
+						{
+							"key": "token",
+							"value": "{{token_value}}"
+						},
+						{
+							"key": "name",
+							"value": "Steps"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Checkitem to a checklist",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "https://api.trello.com/1/checklists/67ccf8efd351ea17207e753d/checkItems?name=Step 3&key=9192b6f6c6822b17c1979713c07924a4&token=ATTA4986f7512cd95859fe56863faea2b2ed3a0cde9e41c0795269b6c06bc5ff232eF6272B9E",
+					"protocol": "https",
+					"host": [
+						"api",
+						"trello",
+						"com"
+					],
+					"path": [
+						"1",
+						"checklists",
+						"67ccf8efd351ea17207e753d",
+						"checkItems"
+					],
+					"query": [
+						{
+							"key": "name",
+							"value": "Step 3"
+						},
+						{
+							"key": "key",
+							"value": "{{key_value}}"
+						},
+						{
+							"key": "token",
+							"value": "{{token_value}}"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get a Card",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Accept",
+						"value": "application/json"
+					}
+				],
+				"url": {
+					"raw": "https://api.trello.com/1/cards/67ccf84e1233c0495a994ed0?key=9192b6f6c6822b17c1979713c07924a4&token=ATTA4986f7512cd95859fe56863faea2b2ed3a0cde9e41c0795269b6c06bc5ff232eF6272B9E",
+					"protocol": "https",
+					"host": [
+						"api",
+						"trello",
+						"com"
+					],
+					"path": [
+						"1",
+						"cards",
+						"67ccf84e1233c0495a994ed0"
+					],
+					"query": [
+						{
+							"key": "key",
+							"value": "{{key_value}}"
+						},
+						{
+							"key": "token",
+							"value": "{{token_value}}"
+						}
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
